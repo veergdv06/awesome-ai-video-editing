@@ -1,4 +1,4 @@
-<p align="center">
+<p align="center">g
   <img src="docs/assets/social-preview.png" alt="Awesome AI Video Editing" width="960">
 </p>
 
